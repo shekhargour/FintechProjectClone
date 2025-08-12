@@ -138,21 +138,7 @@ public class Customer {
 	
 	
 
-	public Customer(Long entryNo, String name, String mobileNo, String aadharNo, String os, String bankAccount,
-			String ifsc, String bankName, String branchLocation, String paymentUniqueAddress, LocalDate dob) {
-		super();
-		this.entryNo = entryNo;
-		this.name = name;
-		this.mobileNo = mobileNo;
-		this.aadharNo = aadharNo;
-		this.os = os;
-		this.bankAccount = bankAccount;
-		this.ifsc = ifsc;
-		this.bankName = bankName;
-		this.branchLocation = branchLocation;
-		this.paymentUniqueAddress = paymentUniqueAddress;
-		this.dob = dob;
-	}
+	
 
 	@Override
 	public String toString() {
